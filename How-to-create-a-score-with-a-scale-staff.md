@@ -13,7 +13,6 @@ To recreate the demos of this project :
 
 To create your own scores, see "Diving deeper" below.
 
-
 ## Custom drawing
 
 Some other sheets like the Chopin sheet are just standard sheets manually edited with [Inkscape](https://inkscape.org/).
@@ -52,3 +51,6 @@ Some features that are needed :
 - Get the ledger lines to stick to the new staff lines convention, instead of the 2-lines spacing convention (a ledger line is always on a C or a G, and is thick or thin)
 - Have the number of C/G lines automatically adapt to the range of notes played in the bar or on the current line in the page of the sheet.
 (see the varying number of lines between Haendel and Chopin score).
+
+Your help is needed !
+
