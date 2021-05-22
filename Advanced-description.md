@@ -10,7 +10,7 @@ Two remarks :
 - The scale staff allows for fast reading of notes in this situation
 - The thing is not that the scale staff _"is right"_, but that the 5-line staff has a problem.
 
-## The problem with the 2 intervals-spacing line notation
+## Two-notes intervals hinder the reading of notes
 
 The standard 5 line staff has lines on regular two-notes intervals. Because the standard score is made for heptatonic scales, the octave is found after seven intervals, so drawing lines at regular two-notes intervals (for the major scale : C, then E, then G, etc.) leads to C's alternating on and off the line accross different octaves :
 - the C4 is on a line
