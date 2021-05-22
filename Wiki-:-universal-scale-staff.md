@@ -3,7 +3,7 @@ Read the [introductory page](https://github.com/bsciolla/universal-scale-staff) 
 
 ### Wiki Pages
 
-[Examples of scores](https://github.com/bsciolla/universal-scale-staff/wiki/Examples-of-scores)
-
-[Links and resources](https://github.com/bsciolla/universal-scale-staff/wiki/Resources)
+- [Examples of scores](https://github.com/bsciolla/universal-scale-staff/wiki/Examples-of-scores)
+- [How to create a score]https://github.com/bsciolla/universal-scale-staff/wiki/How-to-create-a-score-with-a-scale-staff
+- [Links and resources](https://github.com/bsciolla/universal-scale-staff/wiki/Resources)-- 
 
