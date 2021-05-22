@@ -5,5 +5,15 @@ Some of the pictures shown here are generated with [LilyPond](https://lilypond.o
 
 To be fair, using Lilypond amounts to ["coding"](https://lilypond.org/text-input.html) music, but [visual editors for LilyPond](https://lilypond.org/easier-editing.html) may help.
 
+To recreate the sheet music in :
+
+- Download the .ly files in the [Lilypond folder](https://github.com/bsciolla/universal-scale-staff/tree/main/lilypond), you can download.
+- Copy the content of the file into an online Lilypond editor, such as [lilybin](http://lilybin.com/) or [hacklily](https://www.hacklily.org/) or another Browser-based editors, see [visual editors for LilyPond](https://lilypond.org/easier-editing.html).
+
+
+## Custom drawing
+
+Some other sheets like the Chopin sheet are just standard sheets manually edited with [Inkscape](https://inkscape.org/).
+This approach is not viable in the long run of course.
 
 
