@@ -10,5 +10,10 @@ One of the things worth learning is how to read notes that are directly above or
 
 (Please contribute to help make this more straightforward)
 
+## Learning Standard Keys with the help of the scale staff
+
+TODO : it would be nice to have a way to help learn the standard keys - for those who will have to read them anyway - using the scale staff as a tool.
+
+
 
 
