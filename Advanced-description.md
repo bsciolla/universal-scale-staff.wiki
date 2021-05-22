@@ -33,8 +33,6 @@ This even/odd alternation appears very early in the learning of music, when one 
 
 This is why learning notes in the 5-lines staff is a long process : because there is no repeating pattern accross the octaves.
 
-Also, the pattern repeats accross all octaves. Notice that in this notation, the location of individual notes is not changed : the 5 lines of the staff are simply omitted and replaced by the scale staff lines.
-
 ## Pros in favor of the standard staff
 
 To be fair, one thing that is maybe simpler in the standard notation is the reading of **intervals** for chords.
