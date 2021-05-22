@@ -11,7 +11,7 @@ Moreover, the scale staff is adapted to any clef (Treble, Bass or other Clefs), 
 
 ## Going up the octaves
 
-The standard 5-line sheet system is especially at its limit when going far up or down the scale :
+The standard 5-line staff is especially at its limit when going far up or down the scale :
 
 <img src="https://github.com/bsciolla/universal-scale-staff/blob/main/inkscape/Octaves.png" alt="drawing" width="800"/>
 
