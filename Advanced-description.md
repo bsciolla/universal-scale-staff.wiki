@@ -12,13 +12,16 @@ Two remarks :
 
 ## Two-notes intervals hinder the reading of notes
 
-The standard 5 line staff has lines on regular two-notes intervals. Because the standard score is made for heptatonic scales, the octave is found after seven intervals, so drawing lines at regular two-notes intervals (for the major scale : C, then E, then G, etc.) leads to C's alternating on and off the line accross different octaves :
+The standard 5 line staff has lines on regular two-notes intervals. Because the standard score is made for heptatonic scales, the next octave is found after seven intervals, so drawing lines at regular two-notes intervals (for the major scale : C, then E, then G, etc.) leads to C's alternating on and off the line accross different octaves :
 - the C4 is on a line
 - the C5 is between two lines
 - the C6 is again on a line, etc.
+
 To my knowledge, there is no argument, in terms of music theory, to give any significance to this "even/odd" effect. It is pure noise for identifying notes and is just a consequence of regular two-notes intervals.
 
-Because the standard score is "designed" for heptatonic scales, the octave is found after 7 intervals, so drawing lines at regular one-jump spacing (for the major scale : C, then E, then G, etc.) leads to C's alternating on and off the line accross different octaves.
+This even/odd alternation appears very early in the learning of music, when one learns notes on the Treble Clef : the notes C4 and C5 must be learned one after the other, and the octave interval, which is very meaningful musically, is not at all visible in the music notation.
+
+
 This is why learning pitches in the 5-lines staff is a long process : because there is no repeating pattern accross the octaves.
 
 Also, the pattern repeats accross all octaves. Notice that in this notation, the location of individual notes is not changed : the 5 lines of the staff are simply omitted and replaced by the scale staff lines.
