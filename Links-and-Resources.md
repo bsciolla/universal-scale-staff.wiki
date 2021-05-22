@@ -1,0 +1,16 @@
+
+
+## Your help is needed !
+
+This project is free (like freedom). 
+
+How can you contribute ?
+
+- You are an experienced Scheme/Lilypond developper, or a member of the Lilypond community
+- A computer software student, or a defender of free software, or a music pedagogical
+
+Why not give a go on the technical challenge to automate the generation of scale staff sheets ? See [Future projects](https://github.com/bsciolla/universal-scale-staff)
+
+- A student or teacher of music, interested in new pedagogical approaches
+
+Maybe you have ideas on how to improve the readability, or you want to create some resources for teaching ?
