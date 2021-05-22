@@ -21,7 +21,23 @@ This approach is not viable in the long run of course.
 
 ## Diving deeper in Lilypond
 
+Look for example at [onescale.ly](https://github.com/bsciolla/universal-scale-staff/blob/main/lilypond/onescale.ly)
 
+```
+\context PianoStaff << 
+    \context Staff = "one" <<
+       \override Staff.StaffSymbol.line-positions = #'(-5.85 -6 -6.15 -2  0.85 1 1.15)
+       \voiceone
+    >>
+  >>
+```
+The command PianoStaff defines the presence of one staff, and a variable `\voiceone` that defines the actual notes played (not shown).
 
-
+The command :
+```
+       \override Staff.StaffSymbol.line-positions = #'(-5.85 -6 -6.15 -2  0.85 1 1.15)
+```
+actually draws the lines of the scale staff. Since I don't know how to make thin/thick lines yet, I just followed the suggestion in 
+[Lilypond docs for hacking staff lines](http://lilypond.org/doc/v2.18/Documentation/notation/modifying-single-staves)
+to add 3 lines close together to create one, thick, C line.
 
