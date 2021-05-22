@@ -14,6 +14,8 @@ One of the things worth learning is how to read notes that are directly above or
 
 TODO : it would be nice to have a way to help learn the standard keys - for those who will have to read them anyway - leveraging the simplicity of the scale staff to do so.
 
+One can think of a music score whith the scale staff superimposed (on a part) or a thin mark on each bar mimicking the scale staff alongside the Key to learn. 
+
 
 
 
