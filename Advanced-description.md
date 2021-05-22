@@ -2,6 +2,11 @@
 
 The description in the [introduction](https://github.com/bsciolla/universal-scale-staff/edit/main/README.md) shows how to draw the scale staff lines, compared with the way the 5-lines staff is drawn.
 
+Thus the scale staff is not restricted to the C-major key (of course) and generalizes to arbitrary modes or chromatic music using the modern system of key signatures and accidentals.
+
+Moreover, the scale staff is adapted to any clef (Treble, Bass or other Clefs), simply drawing the Clef to set the reference note :
+
+<img src="https://github.com/bsciolla/universal-scale-staff/blob/main/inkscape/twoscales.png" alt="drawing" width="500"/>
 
 
 ## Going up the octaves
