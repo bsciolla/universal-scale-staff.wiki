@@ -11,10 +11,17 @@ To recreate the demos of this project :
 - Copy the content of the file into an online Lilypond editor, such as [lilybin](http://lilybin.com/) or [hacklily](https://www.hacklily.org/) or another Browser-based editors, see [visual editors for LilyPond](https://lilypond.org/easier-editing.html), or compile it with Lilypond directly.
 - You're done.
 
+To create your own scores, see "Diving deeper" below.
+
 
 ## Custom drawing
 
 Some other sheets like the Chopin sheet are just standard sheets manually edited with [Inkscape](https://inkscape.org/).
 This approach is not viable in the long run of course.
+
+## Diving deeper in Lilypond
+
+
+
 
 
