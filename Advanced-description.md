@@ -1,3 +1,8 @@
+## Generalization
+
+The description in the [introduction](https://github.com/bsciolla/universal-scale-staff/edit/main/README.md) shows how to draw the scale staff lines, compared with the way the 5-lines staff is drawn.
+
+
 
 ## Going up the octaves
 
