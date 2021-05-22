@@ -21,10 +21,15 @@ To my knowledge, there is no argument, in terms of music theory, to give any sig
 
 This even/odd alternation appears very early in the learning of music, when one learns notes on the Treble Clef : the notes C4 and C5 must be learned one after the other, and the octave interval, which is very meaningful musically, is not at all visible in the music notation.
 
-
 This is why learning pitches in the 5-lines staff is a long process : because there is no repeating pattern accross the octaves.
 
 Also, the pattern repeats accross all octaves. Notice that in this notation, the location of individual notes is not changed : the 5 lines of the staff are simply omitted and replaced by the scale staff lines.
+
+## Pros in favor of intervals of two-notes between lines.
+
+To be fair, one thing that is maybe simpler in the standard notation is the reading of intervals for chords.
+I think that some experimentation is needed to decide whether chords are harder to read on the staff or not.
+In any case, choosing the standard staff or the scale staff is going to be a tradeoff, between one with easier chord reading and one with much easier note reading.
 
 
 The Treble, Bass or other Clefs are drawn to set the absolute pitch reference.
