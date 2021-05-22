@@ -43,3 +43,12 @@ to stack 3 lines together to mimick a thick line. So you can understand the abov
 ```
        \override Staff.StaffSymbol.line-positions = #'(-6(thick) -2  1(thick))
 ```
+
+## Future projects
+
+I believe that it is vital for the success of this idea to go further into automating the process of creating scores with scale staffs.
+Some features that are needed :
+
+- Get the ledger lines to stick to the new staff lines convention, instead of the 2-lines spacing convention (a ledger line is always on a C or a G, and is thick or thin)
+- Have the number of C/G lines automatically adapt to the range of notes played in the bar or on the current line in the page of the sheet.
+(see the varying number of lines between Haendel and Chopin score).
