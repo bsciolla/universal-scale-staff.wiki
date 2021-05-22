@@ -7,7 +7,7 @@ To be fair, using Lilypond amounts to ["coding"](https://lilypond.org/text-input
 
 To recreate the sheet music in :
 
-- Download the .ly files in the [Lilypond folder](https://github.com/bsciolla/universal-scale-staff/tree/main/lilypond), you can download.
+- Download some .ly files in the [Lilypond folder](https://github.com/bsciolla/universal-scale-staff/tree/main/lilypond).
 - Copy the content of the file into an online Lilypond editor, such as [lilybin](http://lilybin.com/) or [hacklily](https://www.hacklily.org/) or another Browser-based editors, see [visual editors for LilyPond](https://lilypond.org/easier-editing.html).
 
 
