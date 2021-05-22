@@ -13,4 +13,4 @@ Why not give a go on the technical challenge to automate the generation of scale
 
 - A student or teacher of music, interested in new pedagogical approaches
 
-Maybe you have ideas on how to improve the readability, or you want to create some resources for teaching, or ideas ot improve the reach or acceptability of such innovations by the music communities ?
+Maybe you have ideas on how to improve the readability, or you want to create some resources for teaching, or ideas ot improve the reach or acceptability of such innovations by some of the music communities ?
