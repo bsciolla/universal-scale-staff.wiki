@@ -31,7 +31,7 @@ To my knowledge, there is no argument, in terms of music theory, to give any sig
 
 This even/odd alternation appears very early in the learning of music, when one learns notes on the Treble Clef : the notes C4 and C5 must be learned one after the other, and the octave interval, which is very meaningful musically, is not at all visible in the music notation.
 
-This is why learning pitches in the 5-lines staff is a long process : because there is no repeating pattern accross the octaves.
+This is why learning notes in the 5-lines staff is a long process : because there is no repeating pattern accross the octaves.
 
 Also, the pattern repeats accross all octaves. Notice that in this notation, the location of individual notes is not changed : the 5 lines of the staff are simply omitted and replaced by the scale staff lines.
 
