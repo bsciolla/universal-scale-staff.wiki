@@ -39,5 +39,7 @@ The command :
 ```
 actually draws the lines of the scale staff. Since I don't know how to make thin/thick lines yet, I just followed the suggestion in 
 [Lilypond docs for hacking staff lines](http://lilypond.org/doc/v2.18/Documentation/notation/modifying-single-staves)
-to add 3 lines close together to create one, thick, C line.
-
+to stack 3 lines together to mimick a thick line. So you can understand the above as :
+```
+       \override Staff.StaffSymbol.line-positions = #'(-6(thick) -2  1(thick))
+```
