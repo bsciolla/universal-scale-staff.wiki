@@ -40,10 +40,6 @@ I think that some experimentation is needed to decide whether chords are harder 
 In any case, choosing the standard staff or the scale staff is going to be a tradeoff, between one with easier chord reading and one with much easier note reading.
 
 
-This pitch staff notation can apply to any score, for any instrument. With this, learning notes on the different clefs is not needed anymore, and musicians don't need to specialize in reading on treble, alto, tenor and bass clefs : all scores look alike.
-
-
-The Treble, Bass or other Clefs are drawn to set the absolute pitch reference.
-
+This pitch staff notation applies to any score, for any instrument. With this, learning notes on the different clefs is not needed anymore, and musicians don't need to specialize in reading on treble, alto, tenor and bass clefs : all scores look alike.
 
 
