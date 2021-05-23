@@ -1,6 +1,8 @@
 ## Links
 
- [The Music Notation Project](http://musicnotation.org/) 
+*  [The Music Notation Project](http://musicnotation.org/) "The Music Notation Project fosters communication, cooperation, and the exchange of ideas and resources among those interested in alternative music notation systems and similar subjects."
+* Lilypond - 
+
 
 ## Your help is needed !
 
