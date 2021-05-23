@@ -4,7 +4,7 @@
 
 This project is free (like freedom). 
 
-How can you contribute ?
+Do you like this ? How can you contribute ?
 
 - You are an experienced Scheme/Lilypond developper, or a member of the Lilypond community
 - A computer software student, or a defender of free software
