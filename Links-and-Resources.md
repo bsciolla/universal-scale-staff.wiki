@@ -1,7 +1,7 @@
 ## Links
 
 *  [The Music Notation Project](http://musicnotation.org/) "The Music Notation Project fosters communication, cooperation, and the exchange of ideas and resources among those interested in alternative music notation systems and similar subjects."
-* Lilypond - 
+* [Lilypond](https://lilypond.org/index.en.html) - LilyPond is a music engraving program, devoted to producing the highest-quality sheet music possible. It brings the aesthetics of traditionally engraved music to computer printouts. LilyPond is free software and part of the GNU Project.
 
 
 ## Your help is needed !
