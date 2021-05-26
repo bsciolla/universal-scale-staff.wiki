@@ -2,7 +2,7 @@
 
 *  [The Music Notation Project](http://musicnotation.org/) "The Music Notation Project fosters communication, cooperation, and the exchange of ideas and resources among those interested in alternative music notation systems and similar subjects."
 * [Lilypond](https://lilypond.org/index.en.html) - LilyPond is a music engraving program, devoted to producing the highest-quality sheet music possible. It brings the aesthetics of traditionally engraved music to computer printouts. LilyPond is free software and part of the GNU Project.
-
+* [Fastgram](https://fastgram.org/) an idea that has the same intent to make notes easy to read. I came to know it after designing this. Work in progress : take the best of the two worlds.
 
 ## Your help is needed !
 
